@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About - Pigeon Pea Varieties</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <script defer src="{{ url_for('static', filename='script.js') }}"></script>
+</head>
+<body>
+  <header>
+    <h1>About Pigeon Pea Varieties</h1>
+    <nav>
+      <a href="{{ url_for('index') }}">Home</a>
+      <a href="{{ url_for('about') }}" class="active">About</a>
+      <a href="{{ url_for('history') }}">History</a>
+      <!-- <button id="themeToggle">🌙</button> -->
+    </nav>
+  </header>
+
+  <main>
+    <h2>About Pigeon Pea (Cajanus cajan)</h2>
+    <p style="max-width: 800px; margin: 20px auto; line-height: 1.7;">
+      Pigeon pea (<strong>Cajanus cajan</strong>) is a major legume crop grown mainly in tropical and subtropical regions. 
+      It plays a crucial role in sustainable agriculture as it fixes nitrogen, improves soil fertility, 
+      and provides protein-rich food. It is also known for its drought tolerance and adaptability to semi-arid conditions. 
+      In India, it is commonly known as <em>Tur</em> or <em>Arhar</em>.
+    </p>
+
+    <h3 style="margin-top: 40px;">Major Pigeon Pea Varieties</h3>
+
+    <div class="about-container">
+      <div class="variety-card">
+        <h3>Asha</h3>
+        <p><strong>Origin:</strong> Developed in India, known for excellent drought tolerance.</p>
+        <p><strong>Uses:</strong> Used for dal, seed production, and sustainable farming.</p>
+      </div>
+
+      <div class="variety-card">
+        <h3>Gulbarga</h3>
+        <p><strong>Origin:</strong> Common in North Karnataka region of India.</p>
+        <p><strong>Uses:</strong> High yielding; preferred for intercropping and soil improvement.</p>
+      </div>
+
+      <div class="variety-card">
+        <h3>Latur</h3>
+        <p><strong>Origin:</strong> Cultivated mainly in Maharashtra.</p>
+        <p><strong>Uses:</strong> Resistant to wilt; popular for both food and fodder.</p>
+      </div>
+
+      <div class="variety-card">
+        <h3>Nagpur</h3>
+        <p><strong>Origin:</strong> Popular around the central Indian Nagpur region.</p>
+        <p><strong>Uses:</strong> Excellent cooking quality; widely consumed as tur dal.</p>
+      </div>
+
+      <div class="variety-card">
+        <h3>Navapur</h3>
+        <p><strong>Origin:</strong> Native to Gujarat–Maharashtra border region.</p>
+        <p><strong>Uses:</strong> Early maturing; ideal for stabilizing smallholder farms.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    © 2025 Pigeon Pea Project | Made with 💚 Flask, TensorFlow, and MySQL
+  </footer>
+</body>
+</html>

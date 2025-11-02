@@ -1,0 +1,235 @@
+/* ---------- GLOBAL STYLES ---------- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(120deg, #f4f7f9, #e0f7fa);
+  color: #222;
+  transition: background 0.3s, color 0.3s;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ---------- HEADER & NAV ---------- */
+header {
+  background: linear-gradient(90deg, #00796b, #26a69a);
+  color: white;
+  padding: 1rem 0;
+  text-align: center;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+header h1 {
+  font-size: 1.8rem;
+  letter-spacing: 1px;
+}
+
+nav {
+  margin-top: 10px;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+  margin: 0 15px;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #c8e6c9;
+}
+
+nav .active {
+  border-bottom: 2px solid white;
+  padding-bottom: 3px;
+}
+
+/* ---------- MAIN CONTENT ---------- */
+main {
+  flex: 1;
+  padding: 2rem;
+  text-align: center;
+}
+
+/* Upload Box */
+.upload-box {
+  background: white;
+  border-radius: 15px;
+  padding: 25px;
+  max-width: 450px;
+  margin: 2rem auto;
+  border: 2px dashed #009688;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.upload-box:hover {
+  border-color: #004d40;
+  transform: translateY(-5px);
+}
+
+.upload-box input[type="file"] {
+  display: block;
+  margin: 15px auto;
+}
+
+.upload-box button {
+  background: #00796b;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.upload-box button:hover {
+  background: #004d40;
+}
+
+/* Image Preview */
+#preview {
+  display: none;
+  margin-top: 15px;
+  width: 100%;
+  max-width: 300px;
+  max-height: 250px;
+  object-fit: contain;
+  border-radius: 10px;
+  border: 2px solid #ccc;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+}
+
+/* Result Box */
+.result-box {
+  background: #e8f5e9;
+  border: 1px solid #a5d6a7;
+  border-radius: 15px;
+  padding: 20px;
+  margin-top: 20px;
+  display: inline-block;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: all 0.3s;
+}
+.result-box:hover {
+  transform: scale(1.02);
+}
+
+/* ---------- ABOUT PAGE ---------- */
+.about-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  margin: 30px;
+}
+
+.variety-card {
+  background: white;
+  color:white;
+  width: 280px;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+  transition: all 0.3s;
+}
+
+.variety-card:hover {
+  transform: translateY(-8px);
+  background: #e0f2f1;
+}
+
+.variety-card h3 {
+  color: #00796b;
+  margin-bottom: 10px;
+}
+
+.variety-card p {
+  font-size: 0.9rem;
+  color: #333;
+}
+
+/* ---------- HISTORY PAGE ---------- */
+.history-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.history-card {
+  background: white;
+  width: 250px;
+  border-radius: 15px;
+  padding: 15px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.history-card img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.history-card p {
+  font-size: 0.85rem;
+  color: #555;
+}
+
+/* ---------- FOOTER ---------- */
+footer {
+  background: #004d40;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.9rem;
+  border-top: 3px solid #00796b;
+  margin-top: auto;
+}
+
+/* ---------- DARK MODE ---------- */
+/* body.dark-mode {
+  background: #1b1b1b;
+  color: #f1f1f1;
+} */
+
+/* body.dark-mode header {
+  background: linear-gradient(90deg, #263238, #37474f);
+} */
+
+/* body.dark-mode main,
+body.dark-mode .upload-box,
+body.dark-mode .variety-card,
+body.dark-mode .history-card {
+  background: #2c2c2c;
+  color: #eee;
+  border-color: #444;
+} */
+
+/* body.dark-mode footer {
+  background: #263238;
+  color: white;
+} */
+
+/* #themeToggle {
+  background: white;
+  color: #00796b;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s;
+} */
+
+/* #themeToggle:hover {
+  background: #c8e6c9;
+} */

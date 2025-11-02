@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Prediction History</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<header>
+    <h1>Prediction History</h1>
+    <nav>
+        <a href="/">Home</a>
+        <a href="/about">About</a>
+        <a href="/history" class="active">History</a>
+    </nav>
+</header>
+
+<main>
+    <div class="history-list">
+        {% for h in history %}
+        <div class="history-card">
+            <img src="{{ url_for('static', filename='uploads/' + h.image_name) }}">
+            <p><strong>Label:</strong> {{ h.predicted_label }}</p>
+            <p><strong>Confidence:</strong> {{ h.confidence|round(2) }}%</p>
+            <p><small>{{ h.timestamp }}</small></p>
+        </div>
+        {% else %}
+        <p>No history yet.</p>
+        {% endfor %}
+    </div>
+</main>
+
+<footer>
+    <p>© 2025 Pigeon Pea Classifier</p>
+</footer>
+</body>
+</html>

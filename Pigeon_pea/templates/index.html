@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pigeon Pea Variety Identification</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <script defer src="{{ url_for('static', filename='script.js') }}"></script>
+</head>
+<body>
+  <header>
+    <h1>Pigeon Pea Variety Identification</h1>
+    <nav>
+      <a href="{{ url_for('index') }}" class="active">Home</a>
+      <a href="{{ url_for('about') }}">About</a>
+      <a href="{{ url_for('history') }}">History</a>
+      <!-- <button id="themeToggle">🌙</button> -->
+    </nav>
+  </header>
+
+  <main>
+    <section class="upload-box">
+      <h2>Upload a Pigeon Pea Image</h2>
+      <form action="/" method="POST" enctype="multipart/form-data">
+        <input type="file" name="file" accept="image/*" onchange="previewImage(event)" required>
+        <br>
+        <button type="submit">Analyze Variety</button>
+      </form>
+      <img id="preview" src="#" alt="Image preview">
+    </section>
+
+    {% if prediction %}
+    <section class="result-box">
+      <h3>Prediction Result</h3>
+      <p><strong>Variety:</strong> {{ prediction }}</p>
+      <p><strong>Origin:</strong> {{ origin }}</p>
+      <p><strong>Uses:</strong> {{ uses }}</p>
+      <img src="{{ url_for('static', filename='uploads/' + image_file) }}" alt="Uploaded image">
+    </section>
+    {% endif %}
+  </main>
+
+  <footer>
+    © 2025 Pigeon Pea Identification | Developed with 💚 Flask + TensorFlow
+  </footer>
+</body>
+</html>
